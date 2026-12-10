@@ -84,7 +84,7 @@ No dia a dia eu trabalho com:
 
 <div align="center">
 
-<a href="#-qlik-sense"><img src="https://img.shields.io/badge/Qlik%20Sense-3%20pain%C3%A9is-009848?style=for-the-badge&logo=qlik&logoColor=white"/></a>
+<a href="#-qlik-sense"><img src="https://img.shields.io/badge/Qlik%20Sense-4%20pain%C3%A9is-009848?style=for-the-badge&logo=qlik&logoColor=white"/></a>
 <a href="#-power-bi"><img src="https://img.shields.io/badge/Power%20BI-2%20pain%C3%A9is-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/></a>
 
 </div>
@@ -92,6 +92,14 @@ No dia a dia eu trabalho com:
 <br/>
 
 ## 🟩 Qlik Sense
+
+### 🎯 Painel Estratégico | Desempenho Judicial
+
+Painel da alta gestão com **velocímetro de cumprimento geral que se move conforme os filtros**, **10 KPIs estratégicos** (taxas de congestionamento, IAD, Meta 1, conciliação, prescrição, tempos médios), evolução histórica com **meta e limite crítico**, **ranking de unidades**, **Metas Nacionais do CNJ** e tabela de status com farol. Regras de cálculo documentadas conforme o Glossário do CNJ.
+
+<a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/painel-estrategico/README.md"><img src="img/painel-estrategico.png" width="100%" alt="Painel Estratégico"/></a>
+
+<p align="center"><a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/painel-estrategico/README.md"><b>👉 Ver o painel completo</b></a></p>
 
 ### 🖥️ Parque de TI | Órgão Público
 
