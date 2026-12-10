@@ -82,17 +82,18 @@ No dia a dia eu trabalho com:
 
 ## ⭐ Projetos em destaque
 
-### 🥤 Dashboard Comercial | Rubra Bebidas (projeto autoral · dados fictícios)
+<div align="center">
 
-Projeto de ponta a ponta: **base de vendas gerada em Python** (70 mil registros, 33 SKUs, 3.491 clientes, 27 UFs), **modelo estrela**, **medidas DAX** e dashboard em 3 páginas (**Visão Executiva, Produtos e Embalagens, Canais e Regiões**), com receita × meta × ano anterior, mix zero açúcar, preço por litro, sazonalidade e crescimento × margem por canal.
+<a href="#-qlik-sense"><img src="https://img.shields.io/badge/Qlik%20Sense-3%20pain%C3%A9is-009848?style=for-the-badge&logo=qlik&logoColor=white"/></a>
+<a href="#-power-bi"><img src="https://img.shields.io/badge/Power%20BI-2%20pain%C3%A9is-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/></a>
 
-<a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/vendas-bebidas/README.md"><img src="img/vendas-bebidas.png" width="100%" alt="Dashboard Comercial Rubra Bebidas"/></a>
-
-<p align="center"><a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/vendas-bebidas/README.md"><b>👉 Ver o projeto completo</b></a></p>
+</div>
 
 <br/>
 
-### 🖥️ Parque de TI | Órgão Público (Qlik Sense)
+## 🟩 Qlik Sense
+
+### 🖥️ Parque de TI | Órgão Público
 
 Painel gerencial de **inventário de ativos de TI** cruzado com a base de **RH**: idade do parque, máquinas ociosas, uso de disco, sistemas operacionais e **mapa por município**. Tem ETL em etapas, histórico por *snapshot*, menu de navegação entre 10 páginas e regras documentadas dentro do app.
 
@@ -100,9 +101,8 @@ Painel gerencial de **inventário de ativos de TI** cruzado com a base de **RH**
 
 <p align="center"><a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/parque-de-ti/README.md"><b>👉 Ver o painel completo</b></a></p>
 
-<br/>
 
-### ⚖️ Inspeção de Unidades Judiciárias | Órgão Público (Qlik Sense)
+### ⚖️ Inspeção de Unidades Judiciárias | Órgão Público
 
 Painel de **indicadores para inspeção**: acervo, recebidos, baixados e suspensos do 1º grau à administração. Compara os **painéis antigos** com o **novo cálculo em homologação**, tem **KPIs clicáveis** que direcionam para objetos de detalhe sincronizados (todos mostrando o mesmo valor), explica cada número, faz **drill-down até o registro** e tem uma página de **governança das fontes de dados**. *(exibido com números fictícios)*
 
@@ -110,19 +110,8 @@ Painel de **indicadores para inspeção**: acervo, recebidos, baixados e suspens
 
 <p align="center"><a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/inspecao-unidades/README.md"><b>👉 Ver o painel completo</b></a></p>
 
-<br/>
 
-### 📊 Gestão à Vista | Seguradora (Power BI)
-
-Painel executivo das linhas **Saúde, Vida e Ramos Elementares**: **sinistralidade, prêmio ganho, sinistro retido e avisado**, realizado × orçado × forecast, **farol de atingimento com polaridade**, alternância **Acumulado/Mensal**, séries escolhidas pelo usuário (parâmetros de campo) e **navegação estilo aplicativo**. Página com **modelo estrela e medidas DAX** documentados. *(exibido com números fictícios)*
-
-<a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/gestao-a-vista-seguradora/README.md"><img src="img/gestao-a-vista.png" width="100%" alt="Gestão à Vista - Seguradora"/></a>
-
-<p align="center"><a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/gestao-a-vista-seguradora/README.md"><b>👉 Ver o painel completo</b></a></p>
-
-<br/>
-
-### 🌱 Painel de Sustentabilidade | Órgão Público (Qlik Sense)
+### 🌱 Painel de Sustentabilidade | Órgão Público
 
 Gestão de **consumo e custos** do Plano de Logística Sustentável: **papel, copos, água, energia, telefonia, resíduos, impressão e apoio administrativo**, cada tema com sua própria pasta. Tem alternância **Quantidade × Valor**, velocímetro de **meta**, variação contra o período anterior e séries **mensal e anual**, seguindo o Índice de Desempenho de Sustentabilidade (IDS) do CNJ.
 
@@ -130,7 +119,36 @@ Gestão de **consumo e custos** do Plano de Logística Sustentável: **papel, co
 
 <p align="center"><a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/sustentabilidade/README.md"><b>👉 Ver o painel completo</b></a></p>
 
+
 <br/>
+
+---
+
+## 🟨 Power BI
+
+### 🥤 Dashboard Comercial | Rubra Bebidas · projeto autoral
+
+Projeto de ponta a ponta: **base de vendas gerada em Python** (70 mil registros, 33 SKUs, 3.491 clientes, 27 UFs), **modelo estrela**, **medidas DAX** e dashboard em 3 páginas (**Visão Executiva, Produtos e Embalagens, Canais e Regiões**), com receita × meta × ano anterior, mix zero açúcar, preço por litro, sazonalidade e crescimento × margem por canal.
+
+<a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/vendas-bebidas/README.md"><img src="img/vendas-bebidas.png" width="100%" alt="Dashboard Comercial Rubra Bebidas"/></a>
+
+<p align="center"><a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/vendas-bebidas/README.md"><b>👉 Ver o projeto completo</b></a></p>
+
+
+### 📊 Gestão à Vista | Seguradora
+
+Painel executivo das linhas **Saúde, Vida e Ramos Elementares**: **sinistralidade, prêmio ganho, sinistro retido e avisado**, realizado × orçado × forecast, **farol de atingimento com polaridade**, alternância **Acumulado/Mensal**, séries escolhidas pelo usuário (parâmetros de campo) e **navegação estilo aplicativo**. Página com **modelo estrela e medidas DAX** documentados. *(exibido com números fictícios)*
+
+<a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/gestao-a-vista-seguradora/README.md"><img src="img/gestao-a-vista.png" width="100%" alt="Gestão à Vista - Seguradora"/></a>
+
+<p align="center"><a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/gestao-a-vista-seguradora/README.md"><b>👉 Ver o painel completo</b></a></p>
+
+
+<br/>
+
+---
+
+## 📂 Outros repositórios
 
 <table>
   <tr>
