@@ -142,9 +142,9 @@ Gestão de **consumo e custos** do Plano de Logística Sustentável: **papel, co
 
 ## 🟨 Power BI
 
-### 🩺 Vendas de Planos de Saúde | VidaPlena Saúde
+### 🩺 Vendas de Planos de Saúde | A2 Corretora Prime
 
-Dashboard comercial de uma operadora em 4 páginas: **Visão Comercial, Metas e Ranking, Produtos e Vidas, Canais e Regiões**. Tem **metas por vendedor e equipe com farol**, **ranking e pódio**, **funil de lead a contrato**, **pirâmide etária pelas faixas da ANS**, ticket médio, cancelamento em 90 dias, conversão por canal e crescimento por regional. Banco **PostgreSQL** com **views SQL** para cada indicador (12 mil contratos, 118 mil vidas), **modelo estrela** e **mais de 40 medidas DAX**.
+Dashboard comercial de uma corretora de planos de saúde em 4 páginas: **Visão Comercial, Metas e Ranking, Produtos e Vidas, Canais e Regiões**. Tem **metas por vendedor e equipe com farol**, **ranking e pódio**, **funil de lead a contrato**, **pirâmide etária pelas faixas da ANS**, ticket médio, cancelamento em 90 dias, conversão por canal e crescimento por regional. Banco **PostgreSQL** com **views SQL** para cada indicador (12 mil contratos, 118 mil vidas), **modelo estrela** e **mais de 40 medidas DAX**.
 
 <a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/vendas-plano-saude/README.md"><img src="img/vendas-plano-saude.png" width="100%" alt="Vendas de Planos de Saúde"/></a>
 
