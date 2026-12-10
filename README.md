@@ -69,7 +69,7 @@ No dia a dia eu trabalho com:
 
 Painel gerencial de **inventário de ativos de TI** cruzado com a base de **RH**: idade do parque, máquinas ociosas, uso de disco, sistemas operacionais e **mapa por município**. Tem ETL em etapas, histórico por *snapshot*, menu de navegação entre 10 páginas e regras documentadas dentro do app.
 
-<a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/parque-de-ti/README.md"><img src="https://raw.githubusercontent.com/renatomenezeslima/Portofolio-BI/main/paineis/parque-de-ti/img/01-dashboard.png" width="100%" alt="Painel Parque de TI"/></a>
+<a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/parque-de-ti/README.md"><img src="img/parque-de-ti.png" width="100%" alt="Painel Parque de TI"/></a>
 
 <p align="center"><a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/parque-de-ti/README.md"><b>👉 Ver o painel completo</b></a></p>
 
@@ -89,14 +89,6 @@ Painel gerencial de **inventário de ativos de TI** cruzado com a base de **RH**
     </td>
   </tr>
 </table>
-
----
-
-## 📈 Atividade no GitHub
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=renatomenezeslima&theme=github-compact&hide_border=true&area=true" width="100%" alt="Gráfico de contribuições"/>
-</div>
 
 ---
 
