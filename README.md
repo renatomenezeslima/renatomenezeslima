@@ -102,6 +102,16 @@ Painel de **indicadores para inspeção**: acervo, recebidos, baixados e suspens
 
 <br/>
 
+### 🌱 Painel de Sustentabilidade | Órgão Público (Qlik Sense)
+
+Gestão de **consumo e custos** do Plano de Logística Sustentável: **papel, copos, água, energia, telefonia, resíduos, impressão e apoio administrativo**, cada tema com sua própria pasta. Tem alternância **Quantidade × Valor**, velocímetro de **meta**, variação contra o período anterior e séries **mensal e anual**, seguindo o Índice de Desempenho de Sustentabilidade (IDS) do CNJ.
+
+<a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/sustentabilidade/README.md"><img src="img/sustentabilidade.png" width="100%" alt="Painel de Sustentabilidade"/></a>
+
+<p align="center"><a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/sustentabilidade/README.md"><b>👉 Ver o painel completo</b></a></p>
+
+<br/>
+
 <table>
   <tr>
     <td width="50%" valign="top">
