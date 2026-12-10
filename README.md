@@ -85,7 +85,7 @@ No dia a dia eu trabalho com:
 <div align="center">
 
 <a href="#-qlik-sense"><img src="https://img.shields.io/badge/Qlik%20Sense-4%20pain%C3%A9is-009848?style=for-the-badge&logo=qlik&logoColor=white"/></a>
-<a href="#-power-bi"><img src="https://img.shields.io/badge/Power%20BI-2%20pain%C3%A9is-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/></a>
+<a href="#-power-bi"><img src="https://img.shields.io/badge/Power%20BI-3%20pain%C3%A9is-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/></a>
 
 </div>
 
@@ -133,6 +133,14 @@ Gestão de **consumo e custos** do Plano de Logística Sustentável: **papel, co
 ---
 
 ## 🟨 Power BI
+
+### 🩺 Vendas de Planos de Saúde | VidaPlena Saúde · projeto autoral
+
+Dashboard comercial de uma operadora em 4 páginas: **Visão Comercial, Metas e Ranking, Produtos e Vidas, Canais e Regiões**. Tem **metas por vendedor e equipe com farol**, **ranking e pódio**, **funil de lead a contrato**, **pirâmide etária pelas faixas da ANS**, ticket médio, cancelamento em 90 dias, conversão por canal e crescimento por regional. Base gerada em Python (12 mil contratos, 118 mil vidas), **modelo estrela** e **mais de 40 medidas DAX**.
+
+<a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/vendas-plano-saude/README.md"><img src="img/vendas-plano-saude.png" width="100%" alt="Vendas de Planos de Saúde"/></a>
+
+<p align="center"><a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/vendas-plano-saude/README.md"><b>👉 Ver o projeto completo</b></a></p>
 
 ### 🥤 Dashboard Comercial | Rubra Bebidas · projeto autoral
 
