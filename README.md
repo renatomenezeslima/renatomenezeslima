@@ -134,25 +134,25 @@ Gestão de **consumo e custos** do Plano de Logística Sustentável: **papel, co
 
 ## 🟨 Power BI
 
-### 🩺 Vendas de Planos de Saúde | VidaPlena Saúde · projeto autoral
+### 🩺 Vendas de Planos de Saúde | VidaPlena Saúde
 
-Dashboard comercial de uma operadora em 4 páginas: **Visão Comercial, Metas e Ranking, Produtos e Vidas, Canais e Regiões**. Tem **metas por vendedor e equipe com farol**, **ranking e pódio**, **funil de lead a contrato**, **pirâmide etária pelas faixas da ANS**, ticket médio, cancelamento em 90 dias, conversão por canal e crescimento por regional. Base gerada em Python (12 mil contratos, 118 mil vidas), **modelo estrela** e **mais de 40 medidas DAX**.
+Dashboard comercial de uma operadora em 4 páginas: **Visão Comercial, Metas e Ranking, Produtos e Vidas, Canais e Regiões**. Tem **metas por vendedor e equipe com farol**, **ranking e pódio**, **funil de lead a contrato**, **pirâmide etária pelas faixas da ANS**, ticket médio, cancelamento em 90 dias, conversão por canal e crescimento por regional. Banco **PostgreSQL** com **views SQL** para cada indicador (12 mil contratos, 118 mil vidas), **modelo estrela** e **mais de 40 medidas DAX**.
 
 <a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/vendas-plano-saude/README.md"><img src="img/vendas-plano-saude.png" width="100%" alt="Vendas de Planos de Saúde"/></a>
 
 <p align="center"><a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/vendas-plano-saude/README.md"><b>👉 Ver o projeto completo</b></a></p>
 
-### 👥 Painel de Controle de RH | Grupo Horizonte · projeto autoral
+### 👥 Painel de Controle de RH | Grupo Horizonte
 
-People Analytics em 4 páginas: **Visão Geral do Quadro, Movimentação e Turnover, Absenteísmo e Horas Extras, Remuneração e Desenvolvimento**. Tem headcount, turnover (geral, voluntário e precoce), motivos de desligamento, recrutamento, absenteísmo, custo de horas extras e da folha, **equidade salarial de gênero**, mulheres na liderança e treinamento, tudo com **metas e farol**. Inclui **glossário de indicadores**, modelo de dados e medidas DAX (headcount com datas de admissão e desligamento e `USERELATIONSHIP`).
+People Analytics em 4 páginas: **Visão Geral do Quadro, Movimentação e Turnover, Absenteísmo e Horas Extras, Remuneração e Desenvolvimento**. Tem headcount, turnover (geral, voluntário e precoce), motivos de desligamento, recrutamento, absenteísmo, custo de horas extras e da folha, **equidade salarial de gênero**, mulheres na liderança e treinamento, tudo com **metas e farol**. Inclui **glossário de indicadores**, **views SQL no PostgreSQL**, modelo de dados e medidas DAX (headcount com datas de admissão e desligamento e `USERELATIONSHIP`).
 
 <a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/controle-rh/README.md"><img src="img/controle-rh.png" width="100%" alt="Painel de Controle de RH"/></a>
 
 <p align="center"><a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/controle-rh/README.md"><b>👉 Ver o projeto completo</b></a></p>
 
-### 🥤 Dashboard Comercial | Rubra Bebidas · projeto autoral
+### 🥤 Dashboard Comercial | Rubra Bebidas
 
-Projeto de ponta a ponta: **base de vendas gerada em Python** (70 mil registros, 33 SKUs, 3.491 clientes, 27 UFs), **modelo estrela**, **medidas DAX** e dashboard em 3 páginas (**Visão Executiva, Produtos e Embalagens, Canais e Regiões**), com receita × meta × ano anterior, mix zero açúcar, preço por litro, sazonalidade e crescimento × margem por canal.
+Projeto de ponta a ponta: **banco PostgreSQL** (70 mil vendas, 33 SKUs, 3.491 clientes, 27 UFs) com **views SQL** para os indicadores, **modelo estrela**, **medidas DAX** e dashboard em 3 páginas (**Visão Executiva, Produtos e Embalagens, Canais e Regiões**), com receita × meta × ano anterior, mix zero açúcar, preço por litro, sazonalidade e crescimento × margem por canal.
 
 <a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/vendas-bebidas/README.md"><img src="img/vendas-bebidas.png" width="100%" alt="Dashboard Comercial Rubra Bebidas"/></a>
 
