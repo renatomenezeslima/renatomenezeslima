@@ -85,7 +85,7 @@ No dia a dia eu trabalho com:
 <div align="center">
 
 <a href="#-qlik-sense"><img src="https://img.shields.io/badge/Qlik%20Sense-4%20pain%C3%A9is-009848?style=for-the-badge&logo=qlik&logoColor=white"/></a>
-<a href="#-power-bi"><img src="https://img.shields.io/badge/Power%20BI-3%20pain%C3%A9is-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/></a>
+<a href="#-power-bi"><img src="https://img.shields.io/badge/Power%20BI-4%20pain%C3%A9is-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/></a>
 
 </div>
 
@@ -141,6 +141,14 @@ Dashboard comercial de uma operadora em 4 páginas: **Visão Comercial, Metas e 
 <a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/vendas-plano-saude/README.md"><img src="img/vendas-plano-saude.png" width="100%" alt="Vendas de Planos de Saúde"/></a>
 
 <p align="center"><a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/vendas-plano-saude/README.md"><b>👉 Ver o projeto completo</b></a></p>
+
+### 👥 Painel de Controle de RH | Grupo Horizonte · projeto autoral
+
+People Analytics em 4 páginas: **Visão Geral do Quadro, Movimentação e Turnover, Absenteísmo e Horas Extras, Remuneração e Desenvolvimento**. Tem headcount, turnover (geral, voluntário e precoce), motivos de desligamento, recrutamento, absenteísmo, custo de horas extras e da folha, **equidade salarial de gênero**, mulheres na liderança e treinamento, tudo com **metas e farol**. Inclui **glossário de indicadores**, modelo de dados e medidas DAX (headcount com datas de admissão e desligamento e `USERELATIONSHIP`).
+
+<a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/controle-rh/README.md"><img src="img/controle-rh.png" width="100%" alt="Painel de Controle de RH"/></a>
+
+<p align="center"><a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/controle-rh/README.md"><b>👉 Ver o projeto completo</b></a></p>
 
 ### 🥤 Dashboard Comercial | Rubra Bebidas · projeto autoral
 
