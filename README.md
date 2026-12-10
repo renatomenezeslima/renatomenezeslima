@@ -75,6 +75,16 @@ Painel gerencial de **inventário de ativos de TI** cruzado com a base de **RH**
 
 <br/>
 
+### ⚖️ Inspeção de Unidades Judiciárias | Órgão Público (Qlik Sense)
+
+Painel de **indicadores para inspeção**: acervo, recebidos, baixados e suspensos do 1º grau à administração. Compara os **painéis antigos** com o **novo cálculo em homologação**, explica cada número, faz **drill-down até o registro** e tem uma página de **governança das fontes de dados**. *(exibido com números fictícios)*
+
+<a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/inspecao-unidades/README.md"><img src="img/inspecao-unidades.png" width="100%" alt="Painel Inspeção de Unidades Judiciárias"/></a>
+
+<p align="center"><a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/inspecao-unidades/README.md"><b>👉 Ver o painel completo</b></a></p>
+
+<br/>
+
 <table>
   <tr>
     <td width="50%" valign="top">
