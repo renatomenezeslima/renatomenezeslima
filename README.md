@@ -26,6 +26,23 @@ No dia a dia eu trabalho com:
 
 ---
 
+## 🎓 Formação e idiomas
+
+<table>
+  <tr>
+    <td>🎓</td>
+    <td><b>Graduação em Tecnologia da Informação</b></td>
+    <td><img src="https://img.shields.io/badge/Formado-2E7D32?style=flat-square"/></td>
+  </tr>
+  <tr>
+    <td>🇺🇸</td>
+    <td><b>Inglês</b></td>
+    <td><img src="https://img.shields.io/badge/Em%20estudo-2361B0?style=flat-square"/></td>
+  </tr>
+</table>
+
+---
+
 ## 🛠️ Tecnologias e ferramentas
 
 <table>
