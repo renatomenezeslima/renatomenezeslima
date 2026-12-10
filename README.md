@@ -82,6 +82,16 @@ No dia a dia eu trabalho com:
 
 ## ⭐ Projetos em destaque
 
+### 🥤 Dashboard Comercial | Rubra Bebidas (projeto autoral · dados fictícios)
+
+Projeto de ponta a ponta: **base de vendas gerada em Python** (70 mil registros, 33 SKUs, 3.491 clientes, 27 UFs), **modelo estrela**, **medidas DAX** e dashboard em 3 páginas (**Visão Executiva, Produtos e Embalagens, Canais e Regiões**), com receita × meta × ano anterior, mix zero açúcar, preço por litro, sazonalidade e crescimento × margem por canal.
+
+<a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/vendas-bebidas/README.md"><img src="img/vendas-bebidas.png" width="100%" alt="Dashboard Comercial Rubra Bebidas"/></a>
+
+<p align="center"><a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/vendas-bebidas/README.md"><b>👉 Ver o projeto completo</b></a></p>
+
+<br/>
+
 ### 🖥️ Parque de TI | Órgão Público (Qlik Sense)
 
 Painel gerencial de **inventário de ativos de TI** cruzado com a base de **RH**: idade do parque, máquinas ociosas, uso de disco, sistemas operacionais e **mapa por município**. Tem ETL em etapas, histórico por *snapshot*, menu de navegação entre 10 páginas e regras documentadas dentro do app.
