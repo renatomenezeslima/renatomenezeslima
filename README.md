@@ -1,16 +1,105 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**renatomenezeslima/renatomenezeslima** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Renato%20Menezes&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Analista%20de%20Dados%20%7C%20Business%20Intelligence&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Renato Menezes - Analista de Dados"/>
 
-Here are some ideas to get you started:
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=2C9AD8&center=true&vCenter=true&width=600&lines=Transformando+dados+em+decis%C3%B5es;Dashboards+em+Power+BI+e+Qlik+Sense;SQL+%7C+PostgreSQL+%7C+ETL+%7C+Modelagem;Excel+Avan%C3%A7ado+%7C+Business+Intelligence" alt="Typing SVG"/></a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 João Pessoa, Paraíba, Brasil
+
+</div>
+
+---
+
+## 👨‍💻 Sobre mim
+
+Sou **Analista de Dados** com foco em **Business Intelligence**, atuando no **Tribunal de Justiça da Paraíba**.
+
+Meu trabalho é pegar dados espalhados em sistemas e bancos de dados e transformar isso em **painéis claros e indicadores confiáveis**, que ajudam gestores a acompanhar resultados e tomar decisões com segurança.
+
+No dia a dia eu trabalho com:
+
+- 🗄️ **Extração e tratamento de dados** com SQL e PostgreSQL
+- 🔄 **Processos de ETL** e cargas automatizadas
+- 🧱 **Modelagem dimensional** (Star Schema)
+- 📊 **Dashboards gerenciais e estratégicos** em Power BI e Qlik Sense
+- 📈 **Definição de KPIs** e acompanhamento de metas
+
+---
+
+## 🛠️ Tecnologias e ferramentas
+
+<table>
+  <tr>
+    <td align="center"><b>Business Intelligence</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+      <img src="https://img.shields.io/badge/Qlik%20Sense-009848?style=for-the-badge&logo=qlik&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Banco de dados</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white"/>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+      <img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Dados e análise</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/ETL-FF6F00?style=for-the-badge&logo=apacheairflow&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Star%20Schema-6A1B9A?style=for-the-badge&logo=databricks&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Excel%20Avan%C3%A7ado-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Versionamento</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    </td>
+  </tr>
+</table>
+
+---
+
+## ⭐ Projetos em destaque
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📊 <a href="https://github.com/renatomenezeslima/Portofolio-BI">Portfólio de BI</a></h3>
+      <p>Galeria dos painéis que desenvolvi em <b>Power BI</b> e <b>Qlik Sense</b>, com o problema de negócio, a solução, prints e as tecnologias usadas em cada um.</p>
+      <p><img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black"/> <img src="https://img.shields.io/badge/Qlik%20Sense-009848?style=flat&logo=qlik&logoColor=white"/></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎓 <a href="https://github.com/renatomenezeslima/treinamento-decisions-card">Treinamento SQL, ETL e DataViz</a></h3>
+      <p>Trilha completa de dados: exercícios de <b>SQL</b> do básico ao avançado, casos reais de negócio, <b>modelagem dimensional</b>, <b>ETL</b> e construção de dashboards.</p>
+      <p><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/ETL-FF6F00?style=flat"/> <img src="https://img.shields.io/badge/Star%20Schema-6A1B9A?style=flat"/></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📈 Atividade no GitHub
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=renatomenezeslima&theme=github-compact&hide_border=true&area=true" width="100%" alt="Gráfico de contribuições"/>
+</div>
+
+---
+
+## 📫 Contato
+
+<div align="center">
+
+<a href="https://github.com/renatomenezeslima"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+<br/><br/>
+
+<i>Aberto a oportunidades como <b>Analista de Dados / BI</b>.</i>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer" width="100%"/>
