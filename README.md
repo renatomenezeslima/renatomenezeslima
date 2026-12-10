@@ -102,6 +102,16 @@ Painel de **indicadores para inspeção**: acervo, recebidos, baixados e suspens
 
 <br/>
 
+### 📊 Gestão à Vista | Seguradora (Power BI)
+
+Painel executivo das linhas **Saúde, Vida e Ramos Elementares**: **sinistralidade, prêmio ganho, sinistro retido e avisado**, realizado × orçado × forecast, **farol de atingimento com polaridade**, alternância **Acumulado/Mensal**, séries escolhidas pelo usuário (parâmetros de campo) e **navegação estilo aplicativo**. Página com **modelo estrela e medidas DAX** documentados. *(exibido com números fictícios)*
+
+<a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/gestao-a-vista-seguradora/README.md"><img src="img/gestao-a-vista.png" width="100%" alt="Gestão à Vista - Seguradora"/></a>
+
+<p align="center"><a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/gestao-a-vista-seguradora/README.md"><b>👉 Ver o painel completo</b></a></p>
+
+<br/>
+
 ### 🌱 Painel de Sustentabilidade | Órgão Público (Qlik Sense)
 
 Gestão de **consumo e custos** do Plano de Logística Sustentável: **papel, copos, água, energia, telefonia, resíduos, impressão e apoio administrativo**, cada tema com sua própria pasta. Tem alternância **Quantidade × Valor**, velocímetro de **meta**, variação contra o período anterior e séries **mensal e anual**, seguindo o Índice de Desempenho de Sustentabilidade (IDS) do CNJ.
