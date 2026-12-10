@@ -84,7 +84,7 @@ No dia a dia eu trabalho com:
 
 <div align="center">
 
-<a href="#-qlik-sense"><img src="https://img.shields.io/badge/Qlik%20Sense-4%20pain%C3%A9is-009848?style=for-the-badge&logo=qlik&logoColor=white"/></a>
+<a href="#-qlik-sense"><img src="https://img.shields.io/badge/Qlik%20Sense-5%20pain%C3%A9is-009848?style=for-the-badge&logo=qlik&logoColor=white"/></a>
 <a href="#-power-bi"><img src="https://img.shields.io/badge/Power%20BI-4%20pain%C3%A9is-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/></a>
 
 </div>
@@ -100,6 +100,14 @@ Painel da alta gestão com **velocímetro de cumprimento geral que se move confo
 <a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/painel-estrategico/README.md"><img src="img/painel-estrategico.png" width="100%" alt="Painel Estratégico"/></a>
 
 <p align="center"><a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/painel-estrategico/README.md"><b>👉 Ver o painel completo</b></a></p>
+
+### ⚖️ Painel de Produtividade Jurídica | Órgão Público
+
+Acompanha a produção de **projetos de sentença** por assessor, unidade, comarca e circunscrição. Tem 5 KPIs com **set analysis** (produção do mês e acumulada que ignoram o filtro de data), **evolução mensal com botões de ano** e variação contra o ano anterior, **rankings com medalhas**, gráfico com **dimensão alternável** e **dicionário de regras de cálculo** dentro do app.
+
+<a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/produtividade-juridica/README.md"><img src="img/produtividade-juridica.png" width="100%" alt="Painel de Produtividade Jurídica"/></a>
+
+<p align="center"><a href="https://github.com/renatomenezeslima/Portofolio-BI/blob/main/paineis/produtividade-juridica/README.md"><b>👉 Ver o painel completo</b></a></p>
 
 ### 🖥️ Parque de TI | Órgão Público
 
