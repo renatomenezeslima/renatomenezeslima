@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Renato%20Menezes&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Analista%20de%20Dados%20%7C%20Business%20Intelligence&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Renato Menezes - Analista de Dados"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Renato%20Menezes%20Lima%20de%20M%C3%A9lo&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Analista%20de%20Dados%20%7C%20Business%20Intelligence&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Renato Menezes Lima de Mélo - Analista de Dados"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=2C9AD8&center=true&vCenter=true&width=600&lines=Transformando+dados+em+decis%C3%B5es;Dashboards+em+Power+BI+e+Qlik+Sense;SQL+%7C+PostgreSQL+%7C+ETL+%7C+Modelagem;Excel+Avan%C3%A7ado+%7C+Business+Intelligence" alt="Typing SVG"/></a>
 
